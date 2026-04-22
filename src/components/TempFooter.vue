@@ -1,41 +1,7 @@
 <template>
 	<footer class="footer-wrap">
 		<div class="footer">
-			<div class="footer-service">
-				<ul class="service clearfix">
-					<li class="service-item">
-						<a href="//www.mi.com/service/exchange#repaire" target="_blank">
-							<span class="icon"><i class="fa fa-gavel"></i></span>
-							1小时快修服务
-						</a>
-					</li>
-					<li class="service-item">
-						<a href="//www.mi.com/service/exchange#back" target="_blank">
-							<span class="icon"><i class="fa fa-history"></i></span>
-							7天无条件退货
-						</a>
-					</li>
-					<li class="service-item">
-						<a href="//www.mi.com/service/exchange#free" target="_blank">
-							<span class="icon"><i class="fa fa-history"></i></span>
-							15天免费换货
-						</a>
-					</li>
-					<li class="service-item">
-						<a href="//www.mi.com/service/exchange#mail" target="_blank">
-							<span class="icon"><i class="fa fa-gift"></i></span>
-							满150元包邮
-						</a>
-					</li>
-					<li class="service-item">
-						<a href="//www.mi.com/static/maintainlocation/" target="_blank">
-							<span class="icon"><i class="fa fa-location-arrow"></i></span>
-							520余家售后网点
-						</a>
-					</li>
-				</ul>
-			</div>
-			<div class="footer-info">
+		<div class="footer-info">
 				<ul class="footer-content clearfix">
 					<li class="footer-item">
 						<article class="col-links">
@@ -207,35 +173,9 @@ export default {
 	padding-bottom: 20px;
 }
 
-.footer-service {
-	padding: 27px 0;
-	border-bottom: 1px solid #e0e0e0;
-}
-.service {
-	.service-item {
-		float: left;
-		width: 245px;
-		height: 27px;
-		line-height: 27px;
-		font-size: 16px;
-		color: #616161;
-		padding: 0 40px;
-		box-sizing: border-box;
-		border-right: 1px solid #e0e0e0;
-		&:nth-last-child(1) {
-			border-right: 0;
-		}
-		.icon {
-			display: inline-block;
-			height: 27px;
-			line-height: 27px;
-			font-size: 24px;
-			margin-right: 10px;
-		}
-	}
-}
 .footer-info {
 	padding: 40px 0;
+	border-top: 1px solid #e0e0e0;
 }
 
 .footer-content {

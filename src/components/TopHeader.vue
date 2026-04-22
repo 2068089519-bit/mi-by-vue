@@ -64,6 +64,18 @@
 				</li>
 			</ul>
 		</div>
+		<div class="service-bar">
+			<div class="service-container">
+				<ul class="service-list">
+					<li class="service-item" v-for="item in serviceItems">
+						<a :href="item.url" target="_blank">
+							<span class="service-icon"><i :class="item.icon"></i></span>
+							<span class="service-text">{{item.name}}</span>
+						</a>
+					</li>
+				</ul>
+			</div>
+		</div>
 	</div>
 </template>
 
@@ -137,6 +149,13 @@ export default {
 				{name: '服务', sourceUrl: '//www.mi.com/service/'},
 				{name: '社区', sourceUrl: 'http://www.xiaomi.cn'},
 				{name: '我的地址', sourceUrl: '#'}
+			],
+			serviceItems: [
+				{name: '预约维修服务', icon: 'fa fa-gavel', url: '//www.mi.com/service/exchange#repaire'},
+				{name: '7天无理由退货', icon: 'fa fa-history', url: '//www.mi.com/service/exchange#back'},
+				{name: '15天免费换货', icon: 'fa fa-history', url: '//www.mi.com/service/exchange#free'},
+				{name: '满150元包邮', icon: 'fa fa-gift', url: '//www.mi.com/service/exchange#mail'},
+				{name: '520余家售后网点', icon: 'fa fa-location-arrow', url: '//www.mi.com/static/maintainlocation/'}
 			],
 			results: [
 				{name: '小米手机5', number: '11'},
@@ -240,6 +259,7 @@ export default {
 
 .header-navs {
 	position: relative;
+	margin-right: 320px;
 }
 
 .navs {
@@ -269,29 +289,39 @@ export default {
 	position: absolute;
 	top: 23px;
 	right: 0;
-	width: 295px;
-	height: 50px;
+	width: 320px;
+	height: 44px;
 	border: 1px solid #e0e0e0;
+	border-radius: 22px;
+	transition: all 0.3s ease;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+	overflow: hidden;
+	&:hover {
+		border-color: #ff6700;
+		box-shadow: 0 4px 12px rgba(255, 103, 0, 0.15);
+	}
 	.hot-word {
 		position: absolute;
-		top: 14px;
-    right: 62px;
+		top: 11px;
+    right: 56px;
     z-index: 2;
     text-align: right;
 		.hot-item {
 			float: left;
 			width: auto;
-			height: 18px;
-			line-height: 18px;
-			padding: 0 5px;
+			height: 20px;
+			line-height: 20px;
+			padding: 0 8px;
 			font-size: 12px;
-			background: #eee;
-    	color: #757575;
+			background: rgba(255, 103, 0, 0.08);
+    	color: #ff6700;
 			margin-right: 5px;
 			cursor: pointer;
+			border-radius: 10px;
+			transition: all 0.3s ease;
 			&:hover {
 				color: #fff;
-				background: #ff6300;
+				background: #ff6700;
 			}
 		}
 	}
@@ -304,32 +334,38 @@ export default {
 	}
 	.search-ipt {
 		float: left;
-		width: 240px;
+		width: 260px;
 		height: 100%;
 		border: 0;
 		outline: none;
+		padding: 0 18px;
+		font-size: 14px;
+		box-sizing: border-box;
+		background: transparent;
 	}
 	.search-btn {
 		display: block;
 		float: right;
-		width: 50px;
+		width: 52px;
 		height: 100%;
 		border-left: 1px solid #e0e0e0;
 		cursor: pointer;
+		transition: all 0.3s ease;
+		background: linear-gradient(135deg, #ff6700 0%, #ff8533 100%);
 		.icon-search {
 			display: block;
 			width: 20px;
 			height: 20px;
-			margin-top: 15px;
-			margin-left: 15px;
-			background: url('../assets/img/icon-search.png') center center no-repeat;
+			margin-top: 12px;
+			margin-left: 16px;
+			background: url('../assets/img/icon-search-white.png') center center no-repeat;
 			background-size: 100% 100%;
+			transition: transform 0.3s ease;
 		}
 		&:hover {
-			background: #ff6700;
+			background: linear-gradient(135deg, #e55c00 0%, #ff6700 100%);
 			.icon-search {
-				background: url('../assets/img/icon-search-white.png') center center no-repeat;
-				background-size: 100% 100%;
+				transform: scale(1.1);
 			}
 		}
 	}
@@ -337,6 +373,7 @@ export default {
 
 .search-active {
 	border: 1px solid #ff6700;
+	box-shadow: 0 4px 16px rgba(255, 103, 0, 0.2);
 	.search-btn {
 		border-left: 1px solid #ff6700;
 	}
@@ -345,29 +382,37 @@ export default {
 .search-result {
 	display: none;
 	position: absolute;
-	left: -1px;
-	top: 50px;
-	width: 244px;
+	left: 0;
+	top: 48px;
+	width: 100%;
 	height: auto;
 	margin: 0;
-	padding: 0;
+	padding: 8px 0;
 	list-style: none;
 	border: 1px solid #ff6700;
+	border-radius: 8px;
 	z-index: 11;
 	background: #fff;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+	overflow: hidden;
 	li {
-		padding: 7px 13px;
+		padding: 10px 20px;
 		width: 100%;
-		height: 30px;
+		height: auto;
 		box-sizing: border-box;
 		cursor: pointer;
+		transition: background 0.2s ease;
+		&:hover {
+			background: rgba(255, 103, 0, 0.05);
+		}
 		.item-name {
 			float: left;
-			font-size: 12px;
+			font-size: 14px;
+			color: #333;
 		}
 		.item-num {
 			float: right;
-			font-size: 10px;
+			font-size: 12px;
 			color: #b0b0b0;
 		}
 	}
@@ -433,5 +478,57 @@ export default {
 .fadein-enter, .fadein-leave {
   height: 0;
   opacity: 0;
+}
+
+.service-bar {
+	width: 100%;
+	background: #fff;
+	border-bottom: 1px solid #e0e0e0;
+}
+
+.service-container {
+	width: 1226px;
+	margin: 0 auto;
+	padding: 15px 0;
+}
+
+.service-list {
+	display: flex;
+	justify-content: flex-start;
+	align-items: center;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.service-item {
+	flex: 1;
+	text-align: center;
+	border-right: 1px solid #e0e0e0;
+	&:last-child {
+		border-right: none;
+	}
+	a {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		color: #616161;
+		font-size: 16px;
+		text-decoration: none;
+		transition: color 0.3s;
+		&:hover {
+			color: #ff6700;
+		}
+	}
+}
+
+.service-icon {
+	margin-right: 8px;
+	font-size: 24px;
+	line-height: 1;
+}
+
+.service-text {
+	line-height: 1;
 }
 </style>
