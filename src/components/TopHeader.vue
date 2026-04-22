@@ -253,8 +253,57 @@ export default {
 	width: 163px;
 	height: 66px;
 	margin-left: 10px;
-	background: url('../assets/img/win.gif') no-repeat;
-	background-size: 100% 100%;
+	background: linear-gradient(135deg, #ff6700 0%, #ff8533 50%, #ff6700 100%);
+	background-size: 200% 200%;
+	border-radius: 8px;
+	animation: gradientShift 3s ease-in-out infinite;
+	position: relative;
+	overflow: hidden;
+	
+	&::before {
+		content: '';
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+		width: 40px;
+		height: 40px;
+		background: rgba(255, 255, 255, 0.15);
+		border-radius: 50%;
+		animation: pulse 2s ease-in-out infinite;
+	}
+	
+	&::after {
+		content: '';
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+		width: 20px;
+		height: 20px;
+		background: rgba(255, 255, 255, 0.3);
+		border-radius: 4px;
+	}
+}
+
+@keyframes gradientShift {
+	0%, 100% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+}
+
+@keyframes pulse {
+	0%, 100% {
+		transform: translate(-50%, -50%) scale(1);
+		opacity: 0.15;
+	}
+	50% {
+		transform: translate(-50%, -50%) scale(1.5);
+		opacity: 0.05;
+	}
 }
 
 .header-navs {

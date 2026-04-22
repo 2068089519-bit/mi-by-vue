@@ -3,7 +3,7 @@
 		<div class="sub-1">
 			<ul class="channels">
 				<li class="channel">
-          <a href="http://www.mi.com/compare/" target="_blank">
+          <a href="//www.mi.com/" target="_blank">
   					<i class="fa fa-mobile fa-fw sub-icon"></i>
             <p class="channel-txt">
   					      选购手机
@@ -13,7 +13,7 @@
 				<div class="line-vertical">
 				</div>
 				<li class="channel">
-          <a href="https://www.mi.com/service/station" target="_blank">
+          <a href="//www.mi.com/static/maintainlocation/" target="_blank">
   					<i class="fa fa-map-marker fa-fw sub-icon"></i>
             <p class="channel-txt">
   					       最近服务站
