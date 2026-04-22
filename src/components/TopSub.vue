@@ -121,7 +121,7 @@ export default {
 	margin: 0;
 	padding: 3px;
 	.channel {
-		width: 56px;
+		width: 75px;
 		height: 82px;
 		cursor: pointer;
 		&:hover{
@@ -135,21 +135,20 @@ export default {
 		.channel-txt {
 			display: block;
       margin: 0;
-			width: 56px;
-			font-size: 11px;
+			width: 75px;
+			font-size: 12px;
 			text-align: center;
 			text-decoration: none;
 			color: rgba(255,255,255,0.7);
 		}
 	}
 	.sub-icon {
-		width: 56px;
+		width: 75px;
 		height: 24px;
 		margin-top: 18px;
 		margin-bottom: 5px;
 		font-size: 20px;
 		color: rgba(255,255,255,0.7);
-		text-align: center;
 	}
 }
 
