@@ -1,6 +1,11 @@
 <template>
 	<div class="top-header">
 		<div class="container">
+			<div class="header-auth">
+				<a href="http://order.mi.com/site/login?redirectUrl=http://www.mi.com/index.html" class="auth-link">登录</a>
+				<span class="auth-separate">|</span>
+				<a href="https://account.xiaomi.com/pass/register" class="auth-link">注册</a>
+			</div>
 			<a href="#" class="icon-mi"></a>
 			<a href="#" class="pic-gif"></a>
 			<div class="header-navs">
@@ -130,7 +135,8 @@ export default {
 				{name: '路由器', type: 'router'},
 				{name: '智能硬件', type: 'hardware'},
 				{name: '服务', sourceUrl: '//www.mi.com/service/'},
-				{name: '社区', sourceUrl: 'http://www.xiaomi.cn'}
+				{name: '社区', sourceUrl: 'http://www.xiaomi.cn'},
+				{name: '我的地址', sourceUrl: '#'}
 			],
 			results: [
 				{name: '小米手机5', number: '11'},
@@ -194,6 +200,27 @@ export default {
 	width: 1226px;
 	height: 100%;
 	margin: 0 auto;
+}
+
+.header-auth {
+	margin-right: 20px;
+	display: flex;
+	align-items: center;
+}
+
+.auth-link {
+	font-size: 14px;
+	color: #333;
+	text-decoration: none;
+	&:hover {
+		color: #ff6700;
+	}
+}
+
+.auth-separate {
+	margin: 0 8px;
+	color: #b0b0b0;
+	font-size: 12px;
 }
 
 .icon-mi {
