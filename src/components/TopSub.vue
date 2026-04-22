@@ -13,10 +13,34 @@
 				<div class="line-vertical">
 				</div>
 				<li class="channel">
+          <a href="https://www.mi.com/service/station" target="_blank">
+  					<i class="fa fa-map-marker fa-fw sub-icon"></i>
+            <p class="channel-txt">
+  					       最近服务站
+            </p>
+          </a>
+				</li>
+				<div class="line-vertical">
+				</div>
+				<li class="channel">
           <a href="http://qiye.mi.com/" target="_blank">
   					<i class="fa fa-gift fa-fw sub-icon"></i>
             <p class="channel-txt">
   					       企业团购
+            </p>
+          </a>
+				</li>
+				<div class="line-horizontal">
+				</div>
+				<div class="line-horizontal">
+				</div>
+				<div class="line-horizontal">
+				</div>
+				<li class="channel">
+          <a href="http://www.mi.com/c/appdownload/" target="_blank">
+  					<i class="fa fa-mobile-phone fa-fw sub-icon"></i>
+            <p class="channel-txt">
+  					       手机APP
             </p>
           </a>
 				</li>
@@ -30,18 +54,6 @@
             </p>
           </a>
 				</li>
-				<div class="line-horizontal">
-				</div>
-				<div class="line-horizontal">
-				</div>
-				<div class="line-horizontal">
-				</div>
-				<li class="channel">
-          <a href="http://huanxin.mi.com/product/list" target="_blank">
-  					<i class="fa fa-credit-card fa-fw sub-icon"></i>
-            <p class="channel-txt">小米移动</p>
-          </a>
-				</li>
 				<div class="line-vertical">
 				</div>
 				<li class="channel">
@@ -50,16 +62,6 @@
   					<p class="channel-txt">
   					  以旧换新
   					</p>
-          </a>
-				</li>
-				<div class="line-vertical">
-				</div>
-				<li class="channel">
-          <a href="http://recharge.10046.mi.com/" target="_blank">
-  					<i class="fa fa-credit-card-alt fa-fw sub-icon"></i>
-            <p class="channel-txt">
-    					话费充值
-            </p>
           </a>
 				</li>
 			</ul>
@@ -119,7 +121,7 @@ export default {
 	margin: 0;
 	padding: 3px;
 	.channel {
-		width: 75px;
+		width: 56px;
 		height: 82px;
 		cursor: pointer;
 		&:hover{
@@ -133,20 +135,21 @@ export default {
 		.channel-txt {
 			display: block;
       margin: 0;
-			width: 75px;
-			font-size: 12px;
+			width: 56px;
+			font-size: 11px;
 			text-align: center;
 			text-decoration: none;
 			color: rgba(255,255,255,0.7);
 		}
 	}
 	.sub-icon {
-		width: 75px;
+		width: 56px;
 		height: 24px;
 		margin-top: 18px;
 		margin-bottom: 5px;
 		font-size: 20px;
 		color: rgba(255,255,255,0.7);
+		text-align: center;
 	}
 }
 
