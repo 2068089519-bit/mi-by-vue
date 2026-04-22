@@ -14,11 +14,6 @@
 					</li>
 				</ul>
 			</div>
-			<div class="topbar-info">
-				<a href="http://order.mi.com/site/login?redirectUrl=http://www.mi.com/index.html">登陆</a>
-				<span class="nav-separate" v-show="$index !== 8">|</span>
-				<a href="https://account.xiaomi.com/pass/register">注册</a>
-			</div>
 			<div class="topbar-cart fa cart-arrow-down"
         @mouseenter="evtCartEnter"
         @mouseleave="evtCartOut">
@@ -132,23 +127,6 @@ export default {
 	}
 }
 
-.topbar-info {
-	position: absolute;
-	top: 0;
-	right: 140px;
-	height: 40px;
-	line-height: 40px;
-	a {
-		color: #b0b0b0;
-		text-decoration: none;
-    &:hover {
-      color: #fff;
-    }
-	}
-	span {
-		color: #b0b0b0;
-	}
-}
 
 .topbar-cart {
 	position: relative;

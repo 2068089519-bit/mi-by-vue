@@ -41,5 +41,29 @@ export default {
 	height: auto;
 	background: #f5f5f5;
 	padding-bottom: 40px;
+	position: relative;
+	overflow: hidden;
+}
+
+.goods-container::before {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	height: 400px;
+	background: linear-gradient(135deg, rgba(255, 103, 0, 0.03) 0%, rgba(255, 255, 255, 0) 100%);
+	pointer-events: none;
+}
+
+.goods-container::after {
+	content: '';
+	position: absolute;
+	bottom: 0;
+	right: 0;
+	width: 500px;
+	height: 500px;
+	background: radial-gradient(circle, rgba(255, 103, 0, 0.02) 0%, rgba(255, 255, 255, 0) 70%);
+	pointer-events: none;
 }
 </style>
