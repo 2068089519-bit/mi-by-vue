@@ -80,7 +80,7 @@ export default {
 .top-container {
 	width: 100%;
 	height: 40px;
-	background: #333;
+	background: linear-gradient(135deg, #ff6700 0%, #ff8533 100%);
 }
 
 .top-bar {
@@ -111,17 +111,18 @@ export default {
 		line-height: 40px;
 		padding-left: 5px;
 		& :hover {
-			color: #fff;
+			color: rgba(255, 255, 255, 1);
 		}
 		.nav-name {
 			display: inline-block;
 			font-size: 12px;
-			color: #b0b0b0;
+			color: rgba(255, 255, 255, 0.9);
 			text-decoration: none;
+			transition: color 0.3s ease;
 		}
 		.nav-separate {
 			display: inline-block;
-			color: #b0b0b0;
+			color: rgba(255, 255, 255, 0.6);
 			margin-left: 5px;
 		}
 	}
@@ -132,10 +133,12 @@ export default {
 	position: relative;
 	float: right;
 	width: 120px;
-	background: #424242;
+	background: rgba(255, 255, 255, 0.15);
 	height: 40px;
 	line-height: 40px;
 	cursor: pointer;
+	transition: all 0.3s ease;
+	border-radius: 4px;
   &:hover {
     background: #fff;
     a, .icon-cart, span {
@@ -156,18 +159,18 @@ export default {
     width: 100%;
     height: 100%;
 		padding-left: 40px;
-		color: #b0b0b0;
+		color: rgba(255, 255, 255, 0.95);
 		text-decoration: none;
     box-sizing: border-box;
 	}
 	span {
-		color: #b0b0b0;
+		color: rgba(255, 255, 255, 0.95);
 	}
   .icon-cart {
     position: absolute;
     left: 15px;
     top: 10px;
-    color: #b0b0b0;
+    color: rgba(255, 255, 255, 0.95);
     font-size: 20px;
   }
 }
